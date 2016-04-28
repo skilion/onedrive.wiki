@@ -13,4 +13,4 @@ Below shows what a the default config file would look like (`client_id` & `clien
     skip_file = ".*|~*"
     skip_dir = ".*"
 
-By default, onedrive skips dot-files, dot-folders, and files starting with tilde (~).
+By default, onedrive skips dot-files, dot-folders, and files starting with a tilde (~).
