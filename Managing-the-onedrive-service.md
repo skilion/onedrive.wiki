@@ -12,7 +12,7 @@ onedrive comes with a user-level systemd service to sync your files automaticall
 
 Enabling the onedrive service will tell systemd to start it automatically at boot.
 
-Note that be default `systemd` will only keep user services running when a user has at least one active session open. To allow the service to run when you're not logged in, use:
+Note that by default `systemd` will only keep user services running when a user has at least one active session open. To allow the service to run when you're not logged in, use:
 
     # loginctl enable-linger YOURUSERNAME
 
