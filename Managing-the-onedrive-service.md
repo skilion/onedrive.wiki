@@ -19,7 +19,7 @@ Note that by default `systemd` will only keep user services running when a user 
 ## Logs
 To see the logs run:
 
-    journalctl --user --user-unit=onedrive -f
+    journalctl --user-unit=onedrive -f
 
 Note that unprivileged users can only view their user-specific log if the `Storage` directive of the `[Journal]` section of `/etc/systemd/journald.conf` is set to `persistent` (instead of `auto` or `volatile`). (More information: https://lists.freedesktop.org/archives/systemd-devel/2016-October/037554.html )
 
