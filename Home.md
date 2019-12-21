@@ -1,1 +1,1 @@
-Welcome to the onedrive wiki!
+This repo is unmaintained use https://github.com/abraunegg/onedrive instead.
